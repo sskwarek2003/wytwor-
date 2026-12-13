@@ -1,0 +1,12 @@
+node_modules/
+dist/
+*.log
+*.local
+.DS_Store
+.Rhistory
+.vscode/
+.idea/
+
+*.csv
+*.xlsx
+*.sav

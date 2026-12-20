@@ -1,0 +1,290 @@
+{
+  "proba": {
+    "N": 88,
+    "wykluczone": 2,
+    "okres_zbierania": "17.07–2.11.2026",
+    "dobor": "TODO: opis doboru do akceptacji (dziennik: dobór wygodny, grupy studenckie i FB)",
+    "zrodla_liczb": "TODO: zdanie o źródle liczb do akceptacji"
+  },
+  "opis_zbiorczy": {
+    "wiek": {
+      "M": 29.25,
+      "SD": 9.15,
+      "min": 18,
+      "max": 62,
+      "Mdn": 26.0
+    }
+  },
+  "attari": {
+    "M": 3.11,
+    "SD": 0.97,
+    "min": 1.08,
+    "max": 4.92,
+    "alfa": 0.94,
+    "skala": [
+      1,
+      5
+    ]
+  },
+  "cechy": [
+    {
+      "klucz": "intelekt",
+      "nazwa": "Intelekt",
+      "hipoteza": "H1a (+)",
+      "N": 88,
+      "r": -0.03,
+      "r_ci": [
+        -0.24,
+        0.18
+      ],
+      "p": 0.786,
+      "p_holm": 0.994,
+      "rho": -0.03,
+      "rho_ci": [
+        -0.24,
+        0.18
+      ],
+      "p_rho": 0.776,
+      "p_rho_holm": 0.94,
+      "M": 3.74,
+      "SD": 0.71,
+      "alfa": 0.59,
+      "linia_trendu": {
+        "wyraz_wolny": 3.2658,
+        "nachylenie": -0.0405,
+        "zakres_x": [
+          1.75,
+          5.0
+        ]
+      },
+      "kwartyle": {
+        "q1": 3.25,
+        "q3": 4.25,
+        "n_dolny": 25,
+        "n_gorny": 24
+      }
+    },
+    {
+      "klucz": "sumiennosc",
+      "nazwa": "Sumienność",
+      "hipoteza": "H1d (+)",
+      "N": 88,
+      "r": -0.07,
+      "r_ci": [
+        -0.28,
+        0.14
+      ],
+      "p": 0.497,
+      "p_holm": 0.994,
+      "rho": -0.08,
+      "rho_ci": [
+        -0.28,
+        0.13
+      ],
+      "p_rho": 0.47,
+      "p_rho_holm": 0.94,
+      "M": 3.35,
+      "SD": 1.04,
+      "alfa": 0.83,
+      "linia_trendu": {
+        "wyraz_wolny": 3.344,
+        "nachylenie": -0.0686,
+        "zakres_x": [
+          1.25,
+          5.0
+        ]
+      },
+      "kwartyle": {
+        "q1": 2.5,
+        "q3": 4.25,
+        "n_dolny": 24,
+        "n_gorny": 25
+      }
+    },
+    {
+      "klucz": "ekstrawersja",
+      "nazwa": "Ekstrawersja",
+      "hipoteza": "PE1 (bez kierunku)",
+      "N": 88,
+      "r": 0.17,
+      "r_ci": [
+        -0.04,
+        0.37
+      ],
+      "p": 0.113,
+      "p_holm": 0.451,
+      "rho": 0.16,
+      "rho_ci": [
+        -0.05,
+        0.36
+      ],
+      "p_rho": 0.135,
+      "p_rho_holm": 0.405,
+      "M": 3.3,
+      "SD": 1.29,
+      "alfa": 0.93,
+      "linia_trendu": {
+        "wyraz_wolny": 2.6896,
+        "nachylenie": 0.1289,
+        "zakres_x": [
+          1.0,
+          5.0
+        ]
+      },
+      "kwartyle": {
+        "q1": 2.25,
+        "q3": 4.5,
+        "n_dolny": 24,
+        "n_gorny": 24
+      }
+    },
+    {
+      "klucz": "ugodowosc",
+      "nazwa": "Ugodowość",
+      "hipoteza": "H1c (+)",
+      "N": 88,
+      "r": -0.17,
+      "r_ci": [
+        -0.36,
+        0.04
+      ],
+      "p": 0.121,
+      "p_holm": 0.451,
+      "rho": -0.23,
+      "rho_ci": [
+        -0.42,
+        -0.02
+      ],
+      "p_rho": 0.03,
+      "p_rho_holm": 0.148,
+      "M": 3.58,
+      "SD": 1.05,
+      "alfa": 0.85,
+      "linia_trendu": {
+        "wyraz_wolny": 3.6676,
+        "nachylenie": -0.1545,
+        "zakres_x": [
+          1.25,
+          5.0
+        ]
+      },
+      "kwartyle": {
+        "q1": 2.75,
+        "q3": 4.3125,
+        "n_dolny": 23,
+        "n_gorny": 22
+      }
+    },
+    {
+      "klucz": "stabilnosc",
+      "nazwa": "Stabilność emocjonalna",
+      "hipoteza": "H1b (+)",
+      "N": 88,
+      "r": 0.2,
+      "r_ci": [
+        -0.01,
+        0.39
+      ],
+      "p": 0.063,
+      "p_holm": 0.313,
+      "rho": 0.18,
+      "rho_ci": [
+        -0.03,
+        0.38
+      ],
+      "p_rho": 0.086,
+      "p_rho_holm": 0.344,
+      "M": 3.07,
+      "SD": 1.09,
+      "alfa": 0.89,
+      "linia_trendu": {
+        "wyraz_wolny": 2.5663,
+        "nachylenie": 0.1785,
+        "zakres_x": [
+          1.25,
+          5.0
+        ]
+      },
+      "kwartyle": {
+        "q1": 2.0,
+        "q3": 4.0,
+        "n_dolny": 25,
+        "n_gorny": 24
+      }
+    }
+  ],
+  "doswiadczenie": {
+    "a1": {
+      "pytanie": "Jak często korzystasz z narzędzi opartych na sztucznej inteligencji (np. ChatGPT, Claude, Gemini, Copilot i podobne)?",
+      "etykiety": [
+        "nigdy",
+        "rzadko (kilka razy w roku)",
+        "czasami (kilka razy w miesiącu)",
+        "często (kilka razy w tygodniu)",
+        "bardzo często (codziennie lub niemal codziennie)"
+      ],
+      "n_kolumn": [
+        11,
+        9,
+        19,
+        20,
+        29
+      ],
+      "N": 88,
+      "rho": 0.61,
+      "rho_ci": [
+        0.44,
+        0.73
+      ],
+      "p": "< .001"
+    },
+    "a3": {
+      "pytanie": "Jak oceniasz swój poziom wiedzy o tym, jak działają systemy sztucznej inteligencji?",
+      "etykiety": [
+        "zupełnie się nie znam",
+        "słabo się znam",
+        "przeciętnie się znam",
+        "dobrze się znam",
+        "bardzo dobrze się znam"
+      ],
+      "n_kolumn": [
+        5,
+        21,
+        28,
+        23,
+        11
+      ],
+      "N": 88,
+      "rho": 0.51,
+      "rho_ci": [
+        0.32,
+        0.65
+      ],
+      "p": "< .001"
+    },
+    "a2": {
+      "etykiety": [
+        "częściej prywatnie",
+        "mniej więcej po równo",
+        "częściej zawodowo"
+      ],
+      "n_kolumn": [
+        14,
+        13,
+        50
+      ],
+      "N": 77,
+      "Mdn_attari": [
+        3.88,
+        3.75,
+        3.12
+      ]
+    }
+  },
+  "metoda": {
+    "cechy": "r Pearsona, korekta Holma (5 testów); ρ Spearmana uzupełniająco",
+    "doswiadczenie": "ρ Spearmana",
+    "linia_trendu": "prosta regresja MNK ATTARI na cechę, liczona w potoku wizualizacji (do akceptacji)",
+    "zaokraglenie_punktow": "0,1 (połówki w górę); kwartyle na wartościach dokładnych"
+  }
+}

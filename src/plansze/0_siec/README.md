@@ -10,6 +10,9 @@ impulsy na canvasie; przy przewinięciu sieć rozsypuje się w 88 białych krope
 - Pliki: `PlanszaSiec.svelte` (komponent i przelot kropek).
 
 ## Całkowite usunięcie
+
+**Nie usuwaj** `wspolne/SiecNeuronowa.svelte` ani `wspolne/siecNeuronowa.js` – korzysta z nich także outro (`7_outro`).
+
 1. Usuń folder `src/plansze/0_siec/`.
 2. `src/App.svelte`: usuń import `PlanszaSiec` i blok `{#if INTRO_SIEC}<PlanszaSiec />{/if}`;
    w `aktywnaPlansza()` usuń `- (INTRO_SIEC ? 1 : 0)` i linię ze `stan.wSieci`; w klasie tekstu
